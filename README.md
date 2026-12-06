@@ -22,6 +22,9 @@
 
 ## 📊 GitHub Stats
 <p align="center">
+  <img src="https://streak-stats.demolab.com/?user=codebyapurva&theme=nightowl&hide_border=true&cache_seconds=86400" alt="codebyapurva's GitHub Streak" />
+</p>
+<p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=codebyapurva&theme=github-dark&mode=dark" alt="Apurva Jaiswal's GitHub Trophies" />
 </p>
 <p align="center">
