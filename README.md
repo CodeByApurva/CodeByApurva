@@ -22,9 +22,6 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=codebyapurva&theme=nightowl&hide_border=true&cache_seconds=86400" alt="codebyapurva's GitHub Streak" />
-</p>
-<p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=codebyapurva&theme=github-dark&mode=dark" alt="Apurva Jaiswal's GitHub Trophies" />
 </p>
 <p align="center">
@@ -49,7 +46,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="48" height="48" style="margin: 4px;" /></p>
  
 > ## Tools
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/windowsterminal/4D4D4D" alt="Windows Terminal" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/github/8b949e" alt="GitHub" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.simpleicons.org/github/8b949e" alt="GitHub" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /></p>
  
 > ## Design
 <p align="center"><img src="https://www.vectorlogo.zone/logos/adobe/adobe-icon.svg" alt="Adobe" width="48" height="48" style="margin: 4px;" /> <img src="https://img.shields.io/badge/Lr-31A8FF?style=for-the-badge" alt="Adobe Lightroom" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" alt="Adobe Photoshop" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" alt="Canva" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /></p>
